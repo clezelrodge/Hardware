@@ -1,0 +1,9 @@
+node_modules/
+.pnp
+.pnp.js
+.yarn/
+dist/
+build/
+.env
+*.log
+.DS_Store
